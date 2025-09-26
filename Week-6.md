@@ -1,0 +1,3 @@
+The primary goal for this week as the 2nd week of the sprint was to make the grapple hook. the foundation is set from last week with the player controller finished as well as other quality of life changes meaning the project is ready for it.
+
+Starting off with the grapple hook, after researching one way that i found to do it was by firing a sphere trace when the player pushes the grapple button. if said Sphere Trace collides with a wall the player will then grapple for as long as they hold the button down
