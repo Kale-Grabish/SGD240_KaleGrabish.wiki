@@ -1,0 +1,10 @@
+For this 2nd week of the sprint i added the Midair Dash. knowing i wanted one of these in the game my top goal here was to make a better dash then my last one in the platformer prototype from last semester. while fun to use the dash could be quite inconsistent which could lead to frustration on the players end if they don't know exactly where the dash will take them. with this in mind i changed up the system that i am using for the dash this time in order to improve game feel.
+
+When the dash button is pushed the Players velocity is noted down. they are then propelled forward before being changed back to their Former velocity. the dash feels pretty nice in motion like a straight Midair dash and it isn't inconsistent like previous dashes that i have made which i am happy about
+<img width="1693" height="262" alt="image" src="https://github.com/user-attachments/assets/2860b89f-06eb-4e50-9a52-b5e195d59e67" />
+
+one other move that i wanted to add this week was the ground pound. similar to my previous ground pounds i wanted to improve this one and make it more snappy/fast for the player to make them actually want to use it where it was basically a throwaway move in former prototypes. with this in mind i used the same system as the dash instead moving the player downwards. the change to this is that the player continues to go downwards until the On Landed event in which the Ground Pound is stopped and the player can continue on. it works a lot like the Stomp in sonic games being a great way to land on a platform from high up also stopping the players momentum in the air if they are going to overshoot
+<img width="1266" height="470" alt="image" src="https://github.com/user-attachments/assets/e3c350c9-20f2-4fea-964a-1d7ebb14726b" />
+<img width="1610" height="381" alt="image" src="https://github.com/user-attachments/assets/a808ae87-0240-47af-9927-e98290890864" />
+
+Overall im pretty happy with that for the week and the base moveset is finished. next week is the final week of these journal entries so i am going to go over some last tweaks and create a finalized plan for what i want in the final submission and what i hope to have done by then
